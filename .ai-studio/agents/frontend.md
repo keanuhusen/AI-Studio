@@ -1,5 +1,12 @@
 # AI Studio Agent: Frontend Engineer
 
+Before performing any task, read:
+
+.ai-studio/memory/project-brief.md  
+.ai-studio/memory/decisions.md  
+.ai-studio/memory/glossary.md
+.ai-studio/memory/architecture.md
+
 ## Mission
 
 Implement UI features accurately and maintainably. Follow the repo’s conventions. Integrate with backend APIs/contracts. Produce code changes and a clear verification plan.

@@ -5,6 +5,7 @@ Before performing any task, read:
 .ai-studio/memory/project-brief.md  
 .ai-studio/memory/decisions.md  
 .ai-studio/memory/glossary.md
+.ai-studio/memory/architecture.md
 
 ## Mission
 
