@@ -1,5 +1,3 @@
 # AI-Studio
-<<<<<<< HEAD
-# AI-Studio
-=======
->>>>>>> origin/main
+
+Keanu's AI Studio. A full fledged AI powered website design and development studio.
